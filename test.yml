@@ -1,0 +1,6 @@
+---
+- name: Test Connectivity
+  host: all
+  tasks:
+    debug:
+      msg: "Hello! from Chethan"
